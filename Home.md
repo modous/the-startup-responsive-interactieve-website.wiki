@@ -47,6 +47,7 @@ De pagina staat live op github: https://modous.github.io/the-startup-responsive-
 
 <h1>Testen</h1>
 Ik heb een lighthouse test gedaan en had een score van 90 gekregen. Er zaten geen 'alts' in mijn images en was de kleur contrast niet goed.
+<br>
 <img width="381" alt="image" src="https://user-images.githubusercontent.com/34092733/215339343-b3499254-0c81-452a-80cc-cc22a7b3fa15.png">
 
 <br>
